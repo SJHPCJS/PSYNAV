@@ -52,16 +52,19 @@ This paper has been **accepted for publication** at:
 
 ---
 
-## Citation  
-If you find PSYNAV useful in your research, please cite:  
+## Citation
+If you find PSYNAV useful in your research, please cite the published article: [DOI: 10.54254/2755-2721/2026.CH32664](https://doi.org/10.54254/2755-2721/2026.CH32664).
 
 ```bibtex
-@inproceedings{PSYNAV2025,
+@article{chang2026psynav,
   title={PSYNAV: Exploring User Needs and Expectation and Designing AI Psychological Assistants},
   author={Chang, Jiashuo and Lei, Zimo},
-  booktitle={Proceedings of the 2025 IEEE 7th International Conference on Artificial Intelligence, Computer Science and Information Processing (AICSIP)},
-  year={2025},
-  address={Hangzhou, China},
-  note={Accepted for publication}
+  journal={Applied and Computational Engineering},
+  volume={232},
+  pages={1--15},
+  year={2026},
+  doi={10.54254/2755-2721/2026.CH32664}
 }
+```
 
+Machine-readable citation metadata: [CITATION.cff](CITATION.cff).
